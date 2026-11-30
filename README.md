@@ -24,14 +24,15 @@ We study this question using a deliberately simple **product–attribute biparti
 
 ### Key Findings
 
-- **Product-type coherence, not exact matching:** On WANDS, one-hop propagation improves graded nDCG@20 from `0.8444` to `0.8601` (`+0.0156`, Holm-adjusted $p = 0.0358$), but does not improve exact-only relevance (`0.6691` → `0.6520`). It mainly replaces *Irrelevant* items (`-0.46`/query) with *Partial* items (`+0.35`/query) of the right product type.
-- **Fine-grained semantics matter:** Field isolation and degree-preserving attribute shuffles show that correctly assigned semantic features—rather than broad taxonomy or graph connectivity alone—drive most of the gain.
-- **When propagation fails:** The same recipe does not beat the BM25–E5 hybrid on ESCI or ESCI-S, and hurts WANDS queries whose graph neighbourhoods have low relevance purity.
+- **Product-type coherence, not exact matching:** On WANDS, the pre-specified catalog-BM25–fused one-hop reference graph reaches `0.8601` graded nDCG@20 versus `0.8444` for the candidate BM25–E5 hybrid (`+0.0156`, Holm-adjusted $p = 0.0358$), and `0.8634` when matched to the same hybrid scorer, without reliably improving exact-only relevance (`0.6520` and `0.6740` vs. `0.6691`). It mainly replaces *Irrelevant* items (`-0.46`/query) with *Partial* items (`+0.35`/query) of the right product type.
+- **Fine-grained features & assignment sensitivity:** Field isolation shows that cleaned semantic features carry most of the gain over broader taxonomy. Under degree-preserving assignment shuffles, correct product–attribute assignments account for essentially all of the class-only gain, but only part (~31%) of the feature-graph gain, leaving a residual advantage above the hybrid.
+- **When catalog scoring fails:** The same recipe does not beat the BM25–E5 hybrid on ESCI or ESCI-S (including the harder 415-case subset), and shows a negative failure slice on WANDS queries with low-purity graph neighbourhoods.
+- **Lightweight compute:** On a single Apple M4 CPU, building the WANDS reference matrix $X$ (42,994 products, 56,588 attributes, 2.19M non-zeros) takes `3.9 s` offline; online one-hop scoring and fusion takes `1.2 ms/query` over the full catalog (`0.1–0.2 ms/query` on the candidate set $C_q$).
 
-Together, our results identify three conditions for useful catalog propagation (**Relevance–Complementarity–Alignment**):
-1. **Attribute relevance** — shared attributes must link products relevant to the same query intent.
-2. **Signal complementarity** — graph relations must add information not already captured by the independent retriever.
-3. **Objective alignment** — the ranking objective must reward the coarse, type-level coherence that propagation promotes.
+Together, these positive and null results motivate a three-condition diagnostic framework (**Relevance–Complementarity–Alignment**):
+1. **Attribute relevance** — shared attributes should link products relevant to the same query intent.
+2. **Signal complementarity** — graph relations should add information not already captured by the independent retriever.
+3. **Objective alignment** — the ranking objective should reward the coarse, type-level coherence that catalog scoring promotes (e.g., linear 2/1/0 graded gains).
 
 ---
 
@@ -41,12 +42,12 @@ Together, our results identify three conditions for useful catalog propagation (
 | --- | --- | :---: | :---: | --- |
 | **WANDS** (480 queries) | Candidate BM25–E5 hybrid | `0.8444` | `0.6691` | Principal independent baseline |
 | | GRIT / LexBoost | `0.8409` / `0.8520` | `0.6395` / `0.6479` | Graph baselines |
-| | **Reference graph** (1-hop) | **`0.8601`** | `0.6520` | Pre-specified ($\Delta = +0.0156$, $p = 0.0358$) |
+| | **Reference graph** (1-hop) | **`0.8601`** | `0.6520` | Pre-specified, Catalog-BM25 fused ($\Delta = +0.0156$, $p = 0.0358$) |
 | | **Coherence graph** (post hoc) | **`0.8634`** | `0.6740` | Matched BM25–E5 scorer ($\Delta = +0.0189$) |
-| **WANDS 20-item lists** | Hybrid → Reference graph | `0.9338` → **`0.9499`** | — | Gain retained on short lists (`+0.0160`) |
+| **WANDS 20-item lists** | Hybrid → Reference graph | `0.9338` → **`0.9499`** | — | Gain retained on short lists (`+0.0160`, unrounded) |
 | **ESCI** (1,502 cases) | Hybrid → Brand+color graph | `0.9417` → `0.9417` | — | Validation selects zero graph weight |
 | **ESCI-S** (1,502 cases) | Hybrid → Enriched graph | `0.9417` → `0.9417` | — | Task-1 nDCG@20; no gain over hybrid |
-| **ESCI-S hard** (415 cases) | Hybrid → Type+brand/color | `0.8223` → `0.8235` | — | No clear improvement (`+0.0011`) |
+| **ESCI-S hard** (415 cases) | Hybrid → Type+brand/color | `0.8223` → `0.8235` | — | No clear improvement (`+0.0011`, unrounded) |
 
 ---
 
