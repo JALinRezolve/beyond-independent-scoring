@@ -1,0 +1,28 @@
+query_id,query,method,rank,product_id,product_name,label,highlight
+47,porcelain loaf pan,Hybrid BM25 + E5,1,4273,bia cordon bleu mini loaf pan,Partial,False
+47,porcelain loaf pan,Hybrid BM25 + E5,2,30364,portmeirion botanic garden meat loaf dish,Partial,False
+47,porcelain loaf pan,Hybrid BM25 + E5,3,3036,"ayesha home collection porcelain enamel nonstick chef pan with pour spouts , 9.75-inch",Irrelevant,False
+47,porcelain loaf pan,Hybrid BM25 + E5,4,38766,paderno world cuisine non-stick perforated loaf pan,Partial,False
+47,porcelain loaf pan,Hybrid BM25 + E5,72,28574,nordic ware meat loaf pan and lifting trivet,Partial,True
+47,porcelain loaf pan,Heterogeneous attribute graph 1-hop,1,4273,bia cordon bleu mini loaf pan,Partial,False
+47,porcelain loaf pan,Heterogeneous attribute graph 1-hop,2,28572,nordic ware everyday bakeware loaf pan,Partial,False
+47,porcelain loaf pan,Heterogeneous attribute graph 1-hop,3,12675,elbee home non-stick silicone loaf pan,Partial,False
+47,porcelain loaf pan,Heterogeneous attribute graph 1-hop,4,28574,nordic ware meat loaf pan and lifting trivet,Partial,True
+56,royal blue counter height chairs,Hybrid BM25 + E5,1,11221,arsenault polyester cross back counter height dining chair in blue/cream,Partial,False
+56,royal blue counter height chairs,Hybrid BM25 + E5,2,40060,rayle 5 piece counter height dining set,Irrelevant,False
+56,royal blue counter height chairs,Hybrid BM25 + E5,3,6731,royal bar & counter stool,Partial,False
+56,royal blue counter height chairs,Hybrid BM25 + E5,4,10996,royal klismos at the counter 24 '' swivel bar stool,Partial,False
+56,royal blue counter height chairs,Hybrid BM25 + E5,214,10805,frist 24 '' counter stool,Partial,True
+56,royal blue counter height chairs,Heterogeneous attribute graph 1-hop,1,5125,"leatherette upholstered wooden counter height chair with cabriole legs , silver , set of two",Partial,False
+56,royal blue counter height chairs,Heterogeneous attribute graph 1-hop,2,10805,frist 24 '' counter stool,Partial,True
+56,royal blue counter height chairs,Heterogeneous attribute graph 1-hop,3,22866,phineas 24.5 '' counter stool,Partial,False
+56,royal blue counter height chairs,Heterogeneous attribute graph 1-hop,4,10996,royal klismos at the counter 24 '' swivel bar stool,Partial,False
+194,black frame 22 x 36,Hybrid BM25 + E5,1,11778,11 '' x 22 '' picture frame,Partial,False
+194,black frame 22 x 36,Hybrid BM25 + E5,2,7356,black picture frame,Partial,False
+194,black frame 22 x 36,Hybrid BM25 + E5,3,31526,black matted picture frame,Partial,False
+194,black frame 22 x 36,Hybrid BM25 + E5,4,11779,13 '' x 19 '' picture frame,Partial,False
+194,black frame 22 x 36,Hybrid BM25 + E5,28,13904,jurgens mahogany picture frame,Partial,True
+194,black frame 22 x 36,Heterogeneous attribute graph 1-hop,1,13904,jurgens mahogany picture frame,Partial,True
+194,black frame 22 x 36,Heterogeneous attribute graph 1-hop,2,31419,stanek puzzle picture frame,Partial,False
+194,black frame 22 x 36,Heterogeneous attribute graph 1-hop,3,34733,finkel fleur de lis photo holder picture frame,Partial,False
+194,black frame 22 x 36,Heterogeneous attribute graph 1-hop,4,27378,babbie yourown monogrammed welcome 36 in . x 22 in . outdoor door mat,Irrelevant,False

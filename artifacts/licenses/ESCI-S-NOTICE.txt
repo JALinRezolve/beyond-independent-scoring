@@ -1,0 +1,8 @@
+artifacts/data_prep/enriched_esci/products_enriched.parquet is derived from
+ESCI-S: Extended Metadata for Amazon ESCI Dataset, by Roman Grebennikov
+(https://github.com/shuttie/esci-s), distributed under the Apache License,
+Version 2.0 (see Apache-2.0.txt in this folder).
+
+Changes: the file keeps only the ASIN/locale join keys, record type, template,
+category path, and the semantic key-value attributes used by the graph
+experiments in this repository. All other fields were removed.

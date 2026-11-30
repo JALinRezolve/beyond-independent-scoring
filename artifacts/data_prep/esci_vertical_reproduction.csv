@@ -1,0 +1,5 @@
+vertical,products,expected_products,products_match,evaluation_queries,expected_evaluation_queries,evaluation_queries_match,all_queries,train_queries,query_product_pairs,duplicate_query_product_rows_preserved
+fashion,125405,125405,True,772,772,True,7715,6943,147077,1215
+electronics,39075,39075,True,335,335,True,3346,3011,62512,3210
+home,36104,36104,True,251,251,True,2510,2259,48009,367
+sports,22046,22046,True,144,144,True,1440,1296,27081,517

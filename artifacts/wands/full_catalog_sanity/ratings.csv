@@ -1,0 +1,819 @@
+query_id,product_id,rater,hidden_sanity_grade,predicted_grade
+144,41799,ChatGPT-5.6-Sol,More-or-less,More-or-less
+131,24677,ChatGPT-5.6-Sol,Bad,Bad
+409,30823,ChatGPT-5.6-Sol,More-or-less,More-or-less
+131,29934,ChatGPT-5.6-Sol,Bad,Bad
+409,20095,ChatGPT-5.6-Sol,Bad,Bad
+144,24663,ChatGPT-5.6-Sol,More-or-less,More-or-less
+297,1170,ChatGPT-5.6-Sol,More-or-less,More-or-less
+425,32073,ChatGPT-5.6-Sol,More-or-less,Good
+221,22044,ChatGPT-5.6-Sol,More-or-less,Bad
+144,18141,ChatGPT-5.6-Sol,More-or-less,More-or-less
+117,33610,ChatGPT-5.6-Sol,More-or-less,More-or-less
+221,22051,ChatGPT-5.6-Sol,More-or-less,Bad
+176,24387,ChatGPT-5.6-Sol,More-or-less,More-or-less
+1,3867,ChatGPT-5.6-Sol,More-or-less,More-or-less
+186,7928,ChatGPT-5.6-Sol,More-or-less,More-or-less
+381,23607,ChatGPT-5.6-Sol,More-or-less,More-or-less
+389,30291,ChatGPT-5.6-Sol,Good,Good
+131,28192,ChatGPT-5.6-Sol,Bad,Bad
+221,9355,ChatGPT-5.6-Sol,More-or-less,Bad
+425,4869,ChatGPT-5.6-Sol,More-or-less,Bad
+463,17377,ChatGPT-5.6-Sol,More-or-less,Bad
+158,1064,ChatGPT-5.6-Sol,More-or-less,Good
+430,31426,ChatGPT-5.6-Sol,More-or-less,More-or-less
+409,7742,ChatGPT-5.6-Sol,Bad,Bad
+131,34720,ChatGPT-5.6-Sol,Bad,Bad
+131,30743,ChatGPT-5.6-Sol,Bad,Bad
+425,4719,ChatGPT-5.6-Sol,Good,Good
+158,18085,ChatGPT-5.6-Sol,More-or-less,More-or-less
+409,41276,ChatGPT-5.6-Sol,More-or-less,More-or-less
+459,35836,ChatGPT-5.6-Sol,More-or-less,More-or-less
+261,33895,ChatGPT-5.6-Sol,Good,More-or-less
+406,16186,ChatGPT-5.6-Sol,Good,More-or-less
+186,31532,ChatGPT-5.6-Sol,More-or-less,More-or-less
+186,1946,ChatGPT-5.6-Sol,More-or-less,More-or-less
+409,4499,ChatGPT-5.6-Sol,More-or-less,More-or-less
+425,2722,ChatGPT-5.6-Sol,More-or-less,Good
+463,32982,ChatGPT-5.6-Sol,Good,Good
+1,16641,ChatGPT-5.6-Sol,More-or-less,More-or-less
+1,18079,ChatGPT-5.6-Sol,More-or-less,More-or-less
+36,8764,ChatGPT-5.6-Sol,More-or-less,More-or-less
+459,11873,ChatGPT-5.6-Sol,More-or-less,More-or-less
+131,42077,ChatGPT-5.6-Sol,Bad,Bad
+120,21012,ChatGPT-5.6-Sol,More-or-less,Bad
+120,24242,ChatGPT-5.6-Sol,Bad,Bad
+409,29987,ChatGPT-5.6-Sol,More-or-less,More-or-less
+84,15359,ChatGPT-5.6-Sol,Bad,Bad
+1,7997,ChatGPT-5.6-Sol,More-or-less,More-or-less
+72,14335,ChatGPT-5.6-Sol,Good,More-or-less
+409,34689,ChatGPT-5.6-Sol,More-or-less,More-or-less
+131,2624,ChatGPT-5.6-Sol,Bad,Bad
+221,9588,ChatGPT-5.6-Sol,Bad,Bad
+36,18221,ChatGPT-5.6-Sol,Good,Good
+430,16480,ChatGPT-5.6-Sol,Good,More-or-less
+297,40330,ChatGPT-5.6-Sol,Bad,Bad
+131,2100,ChatGPT-5.6-Sol,Bad,Bad
+105,12698,ChatGPT-5.6-Sol,Good,Good
+389,37687,ChatGPT-5.6-Sol,Good,More-or-less
+409,5785,ChatGPT-5.6-Sol,Bad,Bad
+84,39539,ChatGPT-5.6-Sol,Bad,Bad
+297,3259,ChatGPT-5.6-Sol,,More-or-less
+105,13255,ChatGPT-5.6-Sol,Good,Good
+221,33425,ChatGPT-5.6-Sol,Bad,Bad
+176,10538,ChatGPT-5.6-Sol,Good,Bad
+239,14378,ChatGPT-5.6-Sol,Bad,Bad
+131,22583,ChatGPT-5.6-Sol,Bad,Bad
+131,29094,ChatGPT-5.6-Sol,Bad,Bad
+471,19031,ChatGPT-5.6-Sol,Bad,Bad
+131,25427,ChatGPT-5.6-Sol,Bad,Bad
+131,42804,ChatGPT-5.6-Sol,Bad,Bad
+131,20854,ChatGPT-5.6-Sol,Bad,Bad
+131,8085,ChatGPT-5.6-Sol,Bad,Bad
+221,3591,ChatGPT-5.6-Sol,Good,Good
+131,21447,ChatGPT-5.6-Sol,Bad,Bad
+117,36868,ChatGPT-5.6-Sol,Good,More-or-less
+131,8391,ChatGPT-5.6-Sol,Bad,Bad
+293,12897,ChatGPT-5.6-Sol,Bad,Bad
+297,40929,ChatGPT-5.6-Sol,Bad,Bad
+131,30515,ChatGPT-5.6-Sol,Bad,Bad
+389,37896,ChatGPT-5.6-Sol,Good,More-or-less
+131,42552,ChatGPT-5.6-Sol,Bad,Bad
+456,36206,ChatGPT-5.6-Sol,Good,Good
+131,38468,ChatGPT-5.6-Sol,Good,Good
+131,11573,ChatGPT-5.6-Sol,Bad,Bad
+144,26850,ChatGPT-5.6-Sol,Bad,More-or-less
+261,31162,ChatGPT-5.6-Sol,Good,More-or-less
+389,26558,ChatGPT-5.6-Sol,Good,More-or-less
+430,4407,ChatGPT-5.6-Sol,Good,Good
+120,9552,ChatGPT-5.6-Sol,Good,Good
+222,39930,ChatGPT-5.6-Sol,,Bad
+120,11480,ChatGPT-5.6-Sol,Good,Good
+131,25306,ChatGPT-5.6-Sol,Good,Good
+117,39828,ChatGPT-5.6-Sol,Good,More-or-less
+463,25625,ChatGPT-5.6-Sol,Good,Good
+459,11863,ChatGPT-5.6-Sol,Good,Good
+144,20098,ChatGPT-5.6-Sol,Good,Good
+389,24965,ChatGPT-5.6-Sol,Good,More-or-less
+120,12200,ChatGPT-5.6-Sol,Good,Bad
+117,35403,ChatGPT-5.6-Sol,Good,More-or-less
+375,7092,ChatGPT-5.6-Sol,,More-or-less
+456,16549,ChatGPT-5.6-Sol,Good,Good
+239,26561,ChatGPT-5.6-Sol,Good,More-or-less
+117,22447,ChatGPT-5.6-Sol,Good,Bad
+76,25005,ChatGPT-5.6-Sol,,Bad
+222,42367,ChatGPT-5.6-Sol,Good,Good
+344,14834,ChatGPT-5.6-Sol,,More-or-less
+76,10671,ChatGPT-5.6-Sol,,Bad
+375,29021,ChatGPT-5.6-Sol,,More-or-less
+189,19474,ChatGPT-5.6-Sol,,More-or-less
+207,31625,ChatGPT-5.6-Sol,,Bad
+221,38713,ChatGPT-5.6-Sol,,Good
+222,67,ChatGPT-5.6-Sol,,Bad
+367,30629,ChatGPT-5.6-Sol,,Good
+222,22479,ChatGPT-5.6-Sol,,Good
+222,23795,ChatGPT-5.6-Sol,,Bad
+222,5131,ChatGPT-5.6-Sol,,Good
+222,7733,ChatGPT-5.6-Sol,,Good
+367,9383,ChatGPT-5.6-Sol,,More-or-less
+222,6382,ChatGPT-5.6-Sol,,Good
+117,10244,ChatGPT-5.6-Sol,,Good
+207,36926,ChatGPT-5.6-Sol,,Bad
+207,34431,ChatGPT-5.6-Sol,,Bad
+362,18416,ChatGPT-5.6-Sol,,More-or-less
+375,29645,ChatGPT-5.6-Sol,,More-or-less
+367,27951,ChatGPT-5.6-Sol,,Good
+222,22607,ChatGPT-5.6-Sol,,Good
+207,41249,ChatGPT-5.6-Sol,,More-or-less
+189,26287,ChatGPT-5.6-Sol,,Bad
+76,12532,ChatGPT-5.6-Sol,,Bad
+222,26676,ChatGPT-5.6-Sol,,Good
+76,11207,ChatGPT-5.6-Sol,,Bad
+459,27833,ChatGPT-5.6-Sol,,Good
+207,3099,ChatGPT-5.6-Sol,,More-or-less
+344,6503,ChatGPT-5.6-Sol,,More-or-less
+239,38211,ChatGPT-5.6-Sol,,Good
+344,8581,ChatGPT-5.6-Sol,,More-or-less
+367,23967,ChatGPT-5.6-Sol,,Good
+76,11206,ChatGPT-5.6-Sol,,Bad
+367,27058,ChatGPT-5.6-Sol,,More-or-less
+207,9417,ChatGPT-5.6-Sol,,More-or-less
+207,16606,ChatGPT-5.6-Sol,,More-or-less
+375,29640,ChatGPT-5.6-Sol,,More-or-less
+261,23713,ChatGPT-5.6-Sol,,More-or-less
+459,27825,ChatGPT-5.6-Sol,,Good
+344,41108,ChatGPT-5.6-Sol,,More-or-less
+222,19011,ChatGPT-5.6-Sol,,Bad
+189,28376,ChatGPT-5.6-Sol,,Bad
+32,4758,ChatGPT-5.6-Sol,,Good
+375,21996,ChatGPT-5.6-Sol,,More-or-less
+189,27637,ChatGPT-5.6-Sol,,Good
+207,23618,ChatGPT-5.6-Sol,,More-or-less
+222,14487,ChatGPT-5.6-Sol,,Good
+381,42480,ChatGPT-5.6-Sol,,More-or-less
+186,25341,ChatGPT-5.6-Sol,,Bad
+344,3424,ChatGPT-5.6-Sol,,More-or-less
+84,21018,ChatGPT-5.6-Sol,,Bad
+293,37368,ChatGPT-5.6-Sol,,More-or-less
+221,37145,ChatGPT-5.6-Sol,,Good
+367,38714,ChatGPT-5.6-Sol,,Good
+207,26747,ChatGPT-5.6-Sol,,More-or-less
+362,29412,ChatGPT-5.6-Sol,,Bad
+207,19822,ChatGPT-5.6-Sol,,More-or-less
+362,23011,ChatGPT-5.6-Sol,,More-or-less
+207,38168,ChatGPT-5.6-Sol,,More-or-less
+189,6120,ChatGPT-5.6-Sol,,Good
+367,32159,ChatGPT-5.6-Sol,,Bad
+297,5814,ChatGPT-5.6-Sol,,More-or-less
+389,42455,ChatGPT-5.6-Sol,,Good
+76,32370,ChatGPT-5.6-Sol,,Bad
+32,3272,ChatGPT-5.6-Sol,,Good
+222,40523,ChatGPT-5.6-Sol,,Good
+207,4800,ChatGPT-5.6-Sol,,More-or-less
+344,2048,ChatGPT-5.6-Sol,,More-or-less
+297,18131,ChatGPT-5.6-Sol,,More-or-less
+32,17598,ChatGPT-5.6-Sol,,More-or-less
+222,4313,ChatGPT-5.6-Sol,,Good
+189,212,ChatGPT-5.6-Sol,,More-or-less
+76,1193,ChatGPT-5.6-Sol,,Bad
+222,7734,ChatGPT-5.6-Sol,,Good
+375,13847,ChatGPT-5.6-Sol,,More-or-less
+389,11439,ChatGPT-5.6-Sol,,Good
+381,42481,ChatGPT-5.6-Sol,,More-or-less
+367,2700,ChatGPT-5.6-Sol,,Good
+76,12531,ChatGPT-5.6-Sol,,Bad
+344,4271,ChatGPT-5.6-Sol,,More-or-less
+367,15487,ChatGPT-5.6-Sol,,Good
+76,32372,ChatGPT-5.6-Sol,,Bad
+207,11291,ChatGPT-5.6-Sol,,More-or-less
+367,4046,ChatGPT-5.6-Sol,,Good
+367,8396,ChatGPT-5.6-Sol,,Good
+222,16579,ChatGPT-5.6-Sol,,Good
+32,26010,ChatGPT-5.6-Sol,,More-or-less
+84,21010,ChatGPT-5.6-Sol,,Bad
+409,37864,ChatGPT-5.6-Sol,,Good
+207,36026,ChatGPT-5.6-Sol,,More-or-less
+76,3224,ChatGPT-5.6-Sol,,Bad
+189,28375,ChatGPT-5.6-Sol,,Bad
+367,15489,ChatGPT-5.6-Sol,,Bad
+222,27536,ChatGPT-5.6-Sol,,Bad
+186,21167,ChatGPT-5.6-Sol,,Bad
+117,31101,ChatGPT-5.6-Sol,,Good
+222,25163,ChatGPT-5.6-Sol,,Good
+375,17677,ChatGPT-5.6-Sol,,More-or-less
+375,39112,ChatGPT-5.6-Sol,,More-or-less
+36,36881,ChatGPT-5.6-Sol,,More-or-less
+76,32381,ChatGPT-5.6-Sol,,Bad
+207,8719,ChatGPT-5.6-Sol,,More-or-less
+297,40208,ChatGPT-5.6-Sol,,Good
+189,26432,ChatGPT-5.6-Sol,,Bad
+362,22271,ChatGPT-5.6-Sol,,Bad
+344,17758,ChatGPT-5.6-Sol,,More-or-less
+344,19798,ChatGPT-5.6-Sol,,More-or-less
+459,27843,ChatGPT-5.6-Sol,,Good
+344,36830,ChatGPT-5.6-Sol,,More-or-less
+207,24128,ChatGPT-5.6-Sol,,More-or-less
+362,36667,ChatGPT-5.6-Sol,,More-or-less
+367,4410,ChatGPT-5.6-Sol,,More-or-less
+32,29321,ChatGPT-5.6-Sol,,More-or-less
+293,25795,ChatGPT-5.6-Sol,,Good
+76,31848,ChatGPT-5.6-Sol,,Bad
+344,38301,ChatGPT-5.6-Sol,,More-or-less
+76,32368,ChatGPT-5.6-Sol,,Bad
+297,30446,ChatGPT-5.6-Sol,,More-or-less
+32,26142,ChatGPT-5.6-Sol,,More-or-less
+207,17752,ChatGPT-5.6-Sol,,More-or-less
+344,2089,ChatGPT-5.6-Sol,,More-or-less
+367,24279,ChatGPT-5.6-Sol,,Good
+32,38318,ChatGPT-5.6-Sol,,More-or-less
+344,20251,ChatGPT-5.6-Sol,,More-or-less
+117,40903,ChatGPT-5.6-Sol,,Good
+239,12715,ChatGPT-5.6-Sol,,Good
+297,22839,ChatGPT-5.6-Sol,,More-or-less
+32,34409,ChatGPT-5.6-Sol,,More-or-less
+207,24133,ChatGPT-5.6-Sol,,More-or-less
+207,18613,ChatGPT-5.6-Sol,,More-or-less
+32,10746,ChatGPT-5.6-Sol,,More-or-less
+362,29411,ChatGPT-5.6-Sol,,Bad
+76,3222,ChatGPT-5.6-Sol,,Bad
+207,17748,ChatGPT-5.6-Sol,,More-or-less
+362,22270,ChatGPT-5.6-Sol,,Bad
+186,2219,ChatGPT-5.6-Sol,,Bad
+381,42479,ChatGPT-5.6-Sol,,More-or-less
+459,27835,ChatGPT-5.6-Sol,,Good
+222,38333,ChatGPT-5.6-Sol,,Good
+344,17751,ChatGPT-5.6-Sol,,More-or-less
+222,23191,ChatGPT-5.6-Sol,,Bad
+344,36831,ChatGPT-5.6-Sol,,More-or-less
+222,41180,ChatGPT-5.6-Sol,,Bad
+344,13827,ChatGPT-5.6-Sol,,More-or-less
+207,22091,ChatGPT-5.6-Sol,,More-or-less
+36,32935,ChatGPT-5.6-Sol,,Good
+459,27834,ChatGPT-5.6-Sol,,Good
+261,8002,ChatGPT-5.6-Sol,,Good
+344,32412,ChatGPT-5.6-Sol,,More-or-less
+186,41367,ChatGPT-5.6-Sol,,More-or-less
+32,35212,ChatGPT-5.6-Sol,,More-or-less
+459,13593,ChatGPT-5.6-Sol,,More-or-less
+207,8574,ChatGPT-5.6-Sol,,More-or-less
+367,15634,ChatGPT-5.6-Sol,,Good
+362,7924,ChatGPT-5.6-Sol,,More-or-less
+367,1333,ChatGPT-5.6-Sol,,Good
+459,10312,ChatGPT-5.6-Sol,,Good
+375,14189,ChatGPT-5.6-Sol,,More-or-less
+375,10237,ChatGPT-5.6-Sol,,More-or-less
+362,22275,ChatGPT-5.6-Sol,,Bad
+344,5139,ChatGPT-5.6-Sol,,More-or-less
+207,18375,ChatGPT-5.6-Sol,,More-or-less
+344,22737,ChatGPT-5.6-Sol,,More-or-less
+76,1194,ChatGPT-5.6-Sol,,Bad
+381,33558,ChatGPT-5.6-Sol,,More-or-less
+117,10245,ChatGPT-5.6-Sol,,Good
+222,22608,ChatGPT-5.6-Sol,,More-or-less
+84,21015,ChatGPT-5.6-Sol,,Bad
+344,17753,ChatGPT-5.6-Sol,,More-or-less
+222,38534,ChatGPT-5.6-Sol,,Bad
+84,20768,ChatGPT-5.6-Sol,,Bad
+344,14451,ChatGPT-5.6-Sol,,More-or-less
+344,8580,ChatGPT-5.6-Sol,,More-or-less
+367,1332,ChatGPT-5.6-Sol,,Good
+389,22291,ChatGPT-5.6-Sol,,Good
+222,29288,ChatGPT-5.6-Sol,,More-or-less
+367,25802,ChatGPT-5.6-Sol,,Bad
+32,10983,ChatGPT-5.6-Sol,,More-or-less
+222,22476,ChatGPT-5.6-Sol,,Good
+344,33529,ChatGPT-5.6-Sol,,More-or-less
+222,23165,ChatGPT-5.6-Sol,,Bad
+32,17738,ChatGPT-5.6-Sol,,More-or-less
+32,18374,ChatGPT-5.6-Sol,,More-or-less
+456,22504,ChatGPT-5.6-Sol,,Good
+381,42470,ChatGPT-5.6-Sol,,More-or-less
+176,11944,ChatGPT-5.6-Sol,,Bad
+367,14659,ChatGPT-5.6-Sol,,Good
+222,19839,ChatGPT-5.6-Sol,,Bad
+117,40902,ChatGPT-5.6-Sol,,Good
+375,38060,ChatGPT-5.6-Sol,,More-or-less
+239,12713,ChatGPT-5.6-Sol,,Good
+375,39107,ChatGPT-5.6-Sol,,More-or-less
+375,39076,ChatGPT-5.6-Sol,,More-or-less
+207,24122,ChatGPT-5.6-Sol,,More-or-less
+189,26970,ChatGPT-5.6-Sol,,Bad
+344,30010,ChatGPT-5.6-Sol,,More-or-less
+293,33984,ChatGPT-5.6-Sol,,Good
+222,28554,ChatGPT-5.6-Sol,,Bad
+222,38836,ChatGPT-5.6-Sol,,More-or-less
+189,6977,ChatGPT-5.6-Sol,,Good
+344,28884,ChatGPT-5.6-Sol,,More-or-less
+76,32371,ChatGPT-5.6-Sol,,Bad
+189,995,ChatGPT-5.6-Sol,,Bad
+76,6892,ChatGPT-5.6-Sol,,Bad
+381,42483,ChatGPT-5.6-Sol,,More-or-less
+144,41799,DeepSeek-V4-Flash,More-or-less,More-or-less
+131,24677,DeepSeek-V4-Flash,Bad,Bad
+409,30823,DeepSeek-V4-Flash,More-or-less,Good
+131,29934,DeepSeek-V4-Flash,Bad,Bad
+409,20095,DeepSeek-V4-Flash,Bad,Bad
+144,24663,DeepSeek-V4-Flash,More-or-less,More-or-less
+297,1170,DeepSeek-V4-Flash,More-or-less,More-or-less
+425,32073,DeepSeek-V4-Flash,More-or-less,Good
+221,22044,DeepSeek-V4-Flash,More-or-less,Bad
+144,18141,DeepSeek-V4-Flash,More-or-less,More-or-less
+117,33610,DeepSeek-V4-Flash,More-or-less,More-or-less
+221,22051,DeepSeek-V4-Flash,More-or-less,Bad
+176,24387,DeepSeek-V4-Flash,More-or-less,Bad
+1,3867,DeepSeek-V4-Flash,More-or-less,More-or-less
+186,7928,DeepSeek-V4-Flash,More-or-less,Bad
+381,23607,DeepSeek-V4-Flash,More-or-less,More-or-less
+389,30291,DeepSeek-V4-Flash,Good,Good
+131,28192,DeepSeek-V4-Flash,Bad,Bad
+221,9355,DeepSeek-V4-Flash,More-or-less,Bad
+425,4869,DeepSeek-V4-Flash,More-or-less,Bad
+463,17377,DeepSeek-V4-Flash,More-or-less,Bad
+158,1064,DeepSeek-V4-Flash,More-or-less,Good
+430,31426,DeepSeek-V4-Flash,More-or-less,More-or-less
+409,7742,DeepSeek-V4-Flash,Bad,Bad
+131,34720,DeepSeek-V4-Flash,Bad,Bad
+131,30743,DeepSeek-V4-Flash,Bad,Bad
+425,4719,DeepSeek-V4-Flash,Good,Good
+158,18085,DeepSeek-V4-Flash,More-or-less,More-or-less
+409,41276,DeepSeek-V4-Flash,More-or-less,More-or-less
+459,35836,DeepSeek-V4-Flash,More-or-less,More-or-less
+261,33895,DeepSeek-V4-Flash,Good,Good
+406,16186,DeepSeek-V4-Flash,Good,More-or-less
+186,31532,DeepSeek-V4-Flash,More-or-less,More-or-less
+186,1946,DeepSeek-V4-Flash,More-or-less,More-or-less
+409,4499,DeepSeek-V4-Flash,More-or-less,More-or-less
+425,2722,DeepSeek-V4-Flash,More-or-less,Good
+463,32982,DeepSeek-V4-Flash,Good,Good
+1,16641,DeepSeek-V4-Flash,More-or-less,More-or-less
+1,18079,DeepSeek-V4-Flash,More-or-less,More-or-less
+36,8764,DeepSeek-V4-Flash,More-or-less,More-or-less
+459,11873,DeepSeek-V4-Flash,More-or-less,More-or-less
+131,42077,DeepSeek-V4-Flash,Bad,Bad
+120,21012,DeepSeek-V4-Flash,More-or-less,Bad
+120,24242,DeepSeek-V4-Flash,Bad,Bad
+409,29987,DeepSeek-V4-Flash,More-or-less,More-or-less
+84,15359,DeepSeek-V4-Flash,Bad,Bad
+1,7997,DeepSeek-V4-Flash,More-or-less,Bad
+72,14335,DeepSeek-V4-Flash,Good,Good
+409,34689,DeepSeek-V4-Flash,More-or-less,More-or-less
+131,2624,DeepSeek-V4-Flash,Bad,Bad
+221,9588,DeepSeek-V4-Flash,Bad,Bad
+36,18221,DeepSeek-V4-Flash,Good,Good
+430,16480,DeepSeek-V4-Flash,Good,More-or-less
+297,40330,DeepSeek-V4-Flash,Bad,Bad
+131,2100,DeepSeek-V4-Flash,Bad,Bad
+105,12698,DeepSeek-V4-Flash,Good,Good
+389,37687,DeepSeek-V4-Flash,Good,More-or-less
+409,5785,DeepSeek-V4-Flash,Bad,Bad
+84,39539,DeepSeek-V4-Flash,Bad,Bad
+297,3259,DeepSeek-V4-Flash,,More-or-less
+105,13255,DeepSeek-V4-Flash,Good,Good
+221,33425,DeepSeek-V4-Flash,Bad,Bad
+176,10538,DeepSeek-V4-Flash,Good,Bad
+239,14378,DeepSeek-V4-Flash,Bad,Bad
+131,22583,DeepSeek-V4-Flash,Bad,Bad
+131,29094,DeepSeek-V4-Flash,Bad,Bad
+471,19031,DeepSeek-V4-Flash,Bad,Bad
+131,25427,DeepSeek-V4-Flash,Bad,Bad
+131,42804,DeepSeek-V4-Flash,Bad,Bad
+131,20854,DeepSeek-V4-Flash,Bad,Bad
+131,8085,DeepSeek-V4-Flash,Bad,Bad
+221,3591,DeepSeek-V4-Flash,Good,Good
+131,21447,DeepSeek-V4-Flash,Bad,Bad
+117,36868,DeepSeek-V4-Flash,Good,More-or-less
+131,8391,DeepSeek-V4-Flash,Bad,Bad
+293,12897,DeepSeek-V4-Flash,Bad,Bad
+297,40929,DeepSeek-V4-Flash,Bad,Bad
+131,30515,DeepSeek-V4-Flash,Bad,Bad
+389,37896,DeepSeek-V4-Flash,Good,More-or-less
+131,42552,DeepSeek-V4-Flash,Bad,Bad
+456,36206,DeepSeek-V4-Flash,Good,Good
+131,38468,DeepSeek-V4-Flash,Good,Good
+131,11573,DeepSeek-V4-Flash,Bad,Bad
+144,26850,DeepSeek-V4-Flash,Bad,More-or-less
+261,31162,DeepSeek-V4-Flash,Good,Good
+389,26558,DeepSeek-V4-Flash,Good,More-or-less
+430,4407,DeepSeek-V4-Flash,Good,Good
+120,9552,DeepSeek-V4-Flash,Good,Good
+222,39930,DeepSeek-V4-Flash,,Bad
+120,11480,DeepSeek-V4-Flash,Good,Good
+131,25306,DeepSeek-V4-Flash,Good,Good
+117,39828,DeepSeek-V4-Flash,Good,More-or-less
+463,25625,DeepSeek-V4-Flash,Good,Good
+459,11863,DeepSeek-V4-Flash,Good,Good
+144,20098,DeepSeek-V4-Flash,Good,Good
+389,24965,DeepSeek-V4-Flash,Good,More-or-less
+120,12200,DeepSeek-V4-Flash,Good,Good
+117,35403,DeepSeek-V4-Flash,Good,More-or-less
+375,7092,DeepSeek-V4-Flash,,More-or-less
+456,16549,DeepSeek-V4-Flash,Good,Good
+239,26561,DeepSeek-V4-Flash,Good,Good
+117,22447,DeepSeek-V4-Flash,Good,Bad
+76,25005,DeepSeek-V4-Flash,,Bad
+222,42367,DeepSeek-V4-Flash,Good,Good
+344,14834,DeepSeek-V4-Flash,,More-or-less
+76,10671,DeepSeek-V4-Flash,,Bad
+375,29021,DeepSeek-V4-Flash,,More-or-less
+189,19474,DeepSeek-V4-Flash,,Bad
+207,31625,DeepSeek-V4-Flash,,Bad
+221,38713,DeepSeek-V4-Flash,,Good
+222,67,DeepSeek-V4-Flash,,Bad
+367,30629,DeepSeek-V4-Flash,,Good
+222,22479,DeepSeek-V4-Flash,,Good
+222,23795,DeepSeek-V4-Flash,,Bad
+222,5131,DeepSeek-V4-Flash,,Good
+222,7733,DeepSeek-V4-Flash,,Good
+367,9383,DeepSeek-V4-Flash,,More-or-less
+222,6382,DeepSeek-V4-Flash,,Good
+117,10244,DeepSeek-V4-Flash,,Good
+207,36926,DeepSeek-V4-Flash,,Bad
+207,34431,DeepSeek-V4-Flash,,Bad
+362,18416,DeepSeek-V4-Flash,,Good
+375,29645,DeepSeek-V4-Flash,,Good
+367,27951,DeepSeek-V4-Flash,,Good
+222,22607,DeepSeek-V4-Flash,,More-or-less
+207,41249,DeepSeek-V4-Flash,,Bad
+189,26287,DeepSeek-V4-Flash,,Bad
+76,12532,DeepSeek-V4-Flash,,Bad
+222,26676,DeepSeek-V4-Flash,,Good
+76,11207,DeepSeek-V4-Flash,,Bad
+459,27833,DeepSeek-V4-Flash,,Good
+207,3099,DeepSeek-V4-Flash,,Bad
+344,6503,DeepSeek-V4-Flash,,More-or-less
+239,38211,DeepSeek-V4-Flash,,Good
+344,8581,DeepSeek-V4-Flash,,More-or-less
+367,23967,DeepSeek-V4-Flash,,Good
+76,11206,DeepSeek-V4-Flash,,Bad
+367,27058,DeepSeek-V4-Flash,,More-or-less
+207,9417,DeepSeek-V4-Flash,,Bad
+207,16606,DeepSeek-V4-Flash,,Bad
+375,29640,DeepSeek-V4-Flash,,More-or-less
+261,23713,DeepSeek-V4-Flash,,Good
+459,27825,DeepSeek-V4-Flash,,Good
+344,41108,DeepSeek-V4-Flash,,More-or-less
+222,19011,DeepSeek-V4-Flash,,Bad
+189,28376,DeepSeek-V4-Flash,,Bad
+32,4758,DeepSeek-V4-Flash,,More-or-less
+375,21996,DeepSeek-V4-Flash,,Good
+189,27637,DeepSeek-V4-Flash,,Good
+207,23618,DeepSeek-V4-Flash,,Bad
+222,14487,DeepSeek-V4-Flash,,Good
+381,42480,DeepSeek-V4-Flash,,More-or-less
+186,25341,DeepSeek-V4-Flash,,Bad
+344,3424,DeepSeek-V4-Flash,,More-or-less
+84,21018,DeepSeek-V4-Flash,,Bad
+293,37368,DeepSeek-V4-Flash,,Good
+221,37145,DeepSeek-V4-Flash,,Good
+367,38714,DeepSeek-V4-Flash,,Good
+207,26747,DeepSeek-V4-Flash,,Bad
+362,29412,DeepSeek-V4-Flash,,Bad
+207,19822,DeepSeek-V4-Flash,,Bad
+362,23011,DeepSeek-V4-Flash,,Good
+207,38168,DeepSeek-V4-Flash,,Bad
+189,6120,DeepSeek-V4-Flash,,Good
+367,32159,DeepSeek-V4-Flash,,Bad
+297,5814,DeepSeek-V4-Flash,,Bad
+389,42455,DeepSeek-V4-Flash,,Bad
+76,32370,DeepSeek-V4-Flash,,Bad
+32,3272,DeepSeek-V4-Flash,,Good
+222,40523,DeepSeek-V4-Flash,,Good
+207,4800,DeepSeek-V4-Flash,,Bad
+344,2048,DeepSeek-V4-Flash,,More-or-less
+297,18131,DeepSeek-V4-Flash,,Bad
+32,17598,DeepSeek-V4-Flash,,More-or-less
+222,4313,DeepSeek-V4-Flash,,Good
+189,212,DeepSeek-V4-Flash,,Good
+76,1193,DeepSeek-V4-Flash,,Bad
+222,7734,DeepSeek-V4-Flash,,Good
+375,13847,DeepSeek-V4-Flash,,More-or-less
+389,11439,DeepSeek-V4-Flash,,Good
+381,42481,DeepSeek-V4-Flash,,More-or-less
+367,2700,DeepSeek-V4-Flash,,Good
+76,12531,DeepSeek-V4-Flash,,Bad
+344,4271,DeepSeek-V4-Flash,,More-or-less
+367,15487,DeepSeek-V4-Flash,,Good
+76,32372,DeepSeek-V4-Flash,,Bad
+207,11291,DeepSeek-V4-Flash,,Bad
+367,4046,DeepSeek-V4-Flash,,More-or-less
+367,8396,DeepSeek-V4-Flash,,Good
+222,16579,DeepSeek-V4-Flash,,Good
+32,26010,DeepSeek-V4-Flash,,More-or-less
+84,21010,DeepSeek-V4-Flash,,Bad
+409,37864,DeepSeek-V4-Flash,,Good
+207,36026,DeepSeek-V4-Flash,,Bad
+76,3224,DeepSeek-V4-Flash,,Bad
+189,28375,DeepSeek-V4-Flash,,Bad
+367,15489,DeepSeek-V4-Flash,,Bad
+222,27536,DeepSeek-V4-Flash,,Bad
+186,21167,DeepSeek-V4-Flash,,Bad
+117,31101,DeepSeek-V4-Flash,,Good
+222,25163,DeepSeek-V4-Flash,,Good
+375,17677,DeepSeek-V4-Flash,,Good
+375,39112,DeepSeek-V4-Flash,,Good
+36,36881,DeepSeek-V4-Flash,,More-or-less
+76,32381,DeepSeek-V4-Flash,,Bad
+207,8719,DeepSeek-V4-Flash,,Bad
+297,40208,DeepSeek-V4-Flash,,More-or-less
+189,26432,DeepSeek-V4-Flash,,Bad
+362,22271,DeepSeek-V4-Flash,,Bad
+344,17758,DeepSeek-V4-Flash,,More-or-less
+344,19798,DeepSeek-V4-Flash,,More-or-less
+459,27843,DeepSeek-V4-Flash,,Good
+344,36830,DeepSeek-V4-Flash,,More-or-less
+207,24128,DeepSeek-V4-Flash,,Bad
+362,36667,DeepSeek-V4-Flash,,Good
+367,4410,DeepSeek-V4-Flash,,More-or-less
+32,29321,DeepSeek-V4-Flash,,More-or-less
+293,25795,DeepSeek-V4-Flash,,Good
+76,31848,DeepSeek-V4-Flash,,Bad
+344,38301,DeepSeek-V4-Flash,,More-or-less
+76,32368,DeepSeek-V4-Flash,,Bad
+297,30446,DeepSeek-V4-Flash,,Bad
+32,26142,DeepSeek-V4-Flash,,More-or-less
+207,17752,DeepSeek-V4-Flash,,Bad
+344,2089,DeepSeek-V4-Flash,,More-or-less
+367,24279,DeepSeek-V4-Flash,,Good
+32,38318,DeepSeek-V4-Flash,,More-or-less
+344,20251,DeepSeek-V4-Flash,,More-or-less
+117,40903,DeepSeek-V4-Flash,,Good
+239,12715,DeepSeek-V4-Flash,,Good
+297,22839,DeepSeek-V4-Flash,,More-or-less
+32,34409,DeepSeek-V4-Flash,,More-or-less
+207,24133,DeepSeek-V4-Flash,,Bad
+207,18613,DeepSeek-V4-Flash,,Bad
+32,10746,DeepSeek-V4-Flash,,More-or-less
+362,29411,DeepSeek-V4-Flash,,Bad
+76,3222,DeepSeek-V4-Flash,,Bad
+207,17748,DeepSeek-V4-Flash,,Bad
+362,22270,DeepSeek-V4-Flash,,Bad
+186,2219,DeepSeek-V4-Flash,,Bad
+381,42479,DeepSeek-V4-Flash,,More-or-less
+459,27835,DeepSeek-V4-Flash,,Good
+222,38333,DeepSeek-V4-Flash,,Good
+344,17751,DeepSeek-V4-Flash,,More-or-less
+222,23191,DeepSeek-V4-Flash,,Bad
+344,36831,DeepSeek-V4-Flash,,More-or-less
+222,41180,DeepSeek-V4-Flash,,Bad
+344,13827,DeepSeek-V4-Flash,,More-or-less
+207,22091,DeepSeek-V4-Flash,,Bad
+36,32935,DeepSeek-V4-Flash,,Good
+459,27834,DeepSeek-V4-Flash,,Good
+261,8002,DeepSeek-V4-Flash,,Good
+344,32412,DeepSeek-V4-Flash,,More-or-less
+186,41367,DeepSeek-V4-Flash,,More-or-less
+32,35212,DeepSeek-V4-Flash,,More-or-less
+459,13593,DeepSeek-V4-Flash,,More-or-less
+207,8574,DeepSeek-V4-Flash,,Bad
+367,15634,DeepSeek-V4-Flash,,Good
+362,7924,DeepSeek-V4-Flash,,Good
+367,1333,DeepSeek-V4-Flash,,More-or-less
+459,10312,DeepSeek-V4-Flash,,Good
+375,14189,DeepSeek-V4-Flash,,More-or-less
+375,10237,DeepSeek-V4-Flash,,Good
+362,22275,DeepSeek-V4-Flash,,Bad
+344,5139,DeepSeek-V4-Flash,,More-or-less
+207,18375,DeepSeek-V4-Flash,,Bad
+344,22737,DeepSeek-V4-Flash,,More-or-less
+76,1194,DeepSeek-V4-Flash,,Bad
+381,33558,DeepSeek-V4-Flash,,More-or-less
+117,10245,DeepSeek-V4-Flash,,Good
+222,22608,DeepSeek-V4-Flash,,Good
+84,21015,DeepSeek-V4-Flash,,Bad
+344,17753,DeepSeek-V4-Flash,,More-or-less
+222,38534,DeepSeek-V4-Flash,,Bad
+84,20768,DeepSeek-V4-Flash,,Bad
+344,14451,DeepSeek-V4-Flash,,More-or-less
+344,8580,DeepSeek-V4-Flash,,More-or-less
+367,1332,DeepSeek-V4-Flash,,Good
+389,22291,DeepSeek-V4-Flash,,Good
+222,29288,DeepSeek-V4-Flash,,Good
+367,25802,DeepSeek-V4-Flash,,Bad
+32,10983,DeepSeek-V4-Flash,,More-or-less
+222,22476,DeepSeek-V4-Flash,,Good
+344,33529,DeepSeek-V4-Flash,,More-or-less
+222,23165,DeepSeek-V4-Flash,,Bad
+32,17738,DeepSeek-V4-Flash,,More-or-less
+32,18374,DeepSeek-V4-Flash,,More-or-less
+456,22504,DeepSeek-V4-Flash,,Good
+381,42470,DeepSeek-V4-Flash,,More-or-less
+176,11944,DeepSeek-V4-Flash,,Bad
+367,14659,DeepSeek-V4-Flash,,Good
+222,19839,DeepSeek-V4-Flash,,Bad
+117,40902,DeepSeek-V4-Flash,,Good
+375,38060,DeepSeek-V4-Flash,,Good
+239,12713,DeepSeek-V4-Flash,,Good
+375,39107,DeepSeek-V4-Flash,,Good
+375,39076,DeepSeek-V4-Flash,,Good
+207,24122,DeepSeek-V4-Flash,,Bad
+189,26970,DeepSeek-V4-Flash,,Bad
+344,30010,DeepSeek-V4-Flash,,More-or-less
+293,33984,DeepSeek-V4-Flash,,More-or-less
+222,28554,DeepSeek-V4-Flash,,Bad
+222,38836,DeepSeek-V4-Flash,,Good
+189,6977,DeepSeek-V4-Flash,,Good
+344,28884,DeepSeek-V4-Flash,,More-or-less
+76,32371,DeepSeek-V4-Flash,,Bad
+189,995,DeepSeek-V4-Flash,,Bad
+76,6892,DeepSeek-V4-Flash,,Bad
+381,42483,DeepSeek-V4-Flash,,More-or-less
+36,36881,Human 1,,More-or-less
+189,6120,Human 1,,Good
+222,39930,Human 1,,Good
+381,42481,Human 1,,Bad
+32,18374,Human 1,,Good
+186,2219,Human 1,,More-or-less
+293,25795,Human 1,,Good
+430,4407,Human 1,Good,Good
+186,21167,Human 1,,More-or-less
+32,38318,Human 1,,Good
+189,28375,Human 1,,More-or-less
+207,18375,Human 1,,Good
+207,34431,Human 1,,More-or-less
+76,32371,Human 1,,Bad
+176,11944,Human 1,,Good
+222,19839,Human 1,,Good
+261,8002,Human 1,,Good
+344,2048,Human 1,,More-or-less
+297,18131,Human 1,,Good
+189,19474,Human 1,,Good
+297,40929,Human 1,Bad,Bad
+362,29411,Human 1,,Bad
+222,16579,Human 1,,Good
+84,20768,Human 1,,Bad
+367,27058,Human 1,,More-or-less
+76,31848,Human 1,,Bad
+344,2089,Human 1,,Good
+221,33425,Human 1,Bad,Bad
+471,19031,Human 1,Bad,Bad
+32,26142,Human 1,,Good
+222,19011,Human 1,,Bad
+186,7928,Human 1,More-or-less,Bad
+375,21996,Human 1,,Good
+367,4410,Human 1,,Good
+293,33984,Human 1,,Good
+222,41180,Human 1,,Bad
+117,33610,Human 1,More-or-less,Good
+131,29094,Human 1,Bad,More-or-less
+367,23967,Human 1,,Good
+463,25625,Human 1,Good,Good
+120,24242,Human 1,Bad,Bad
+293,37368,Human 1,,Good
+367,27951,Human 1,,Good
+76,1194,Human 1,,Bad
+362,29412,Human 1,,More-or-less
+221,38713,Human 1,,Bad
+76,25005,Human 1,,More-or-less
+344,3424,Human 1,,More-or-less
+375,14189,Human 1,,More-or-less
+261,23713,Human 1,,Good
+375,39076,Human 1,,Good
+76,3224,Human 1,,More-or-less
+344,19798,Human 1,,Good
+189,26970,Human 1,,More-or-less
+456,22504,Human 1,,Good
+32,3272,Human 1,,Good
+117,35403,Human 1,Good,Good
+105,13255,Human 1,Good,Good
+222,28554,Human 1,,Bad
+367,38714,Human 1,,Good
+344,22737,Human 1,,More-or-less
+375,39112,Human 1,,Good
+84,21015,Human 1,,Bad
+239,12713,Human 1,,Good
+425,4719,Human 1,Good,Good
+222,23795,Human 1,,More-or-less
+189,26287,Human 1,,Good
+344,14451,Human 1,,More-or-less
+222,67,Human 1,,Bad
+117,10244,Human 1,,Good
+76,32370,Human 1,,Bad
+222,29288,Human 1,,More-or-less
+222,40523,Human 1,,More-or-less
+409,30823,Human 1,More-or-less,More-or-less
+459,11873,Human 1,More-or-less,Good
+344,38301,Human 1,,Good
+375,29021,Human 1,,Good
+222,6382,Human 1,,More-or-less
+297,5814,Human 1,,More-or-less
+297,30446,Human 1,,Good
+344,28884,Human 1,,More-or-less
+189,26432,Human 1,,More-or-less
+297,22839,Human 1,,Good
+367,14659,Human 1,,More-or-less
+222,42367,Human 1,Good,More-or-less
+84,15359,Human 1,Bad,Bad
+131,38468,Human 1,Good,Good
+207,24133,Human 1,,Good
+430,31426,Human 1,More-or-less,Good
+362,22270,Human 1,,More-or-less
+1,7997,Human 1,More-or-less,Good
+375,39107,Human 1,,More-or-less
+344,30010,Human 1,,Good
+84,21018,Human 1,,Bad
+362,18416,Human 1,,Good
+239,38211,Human 1,,Good
+144,41799,Human 1,More-or-less,Good
+222,38836,Human 1,,More-or-less
+344,20251,Human 1,,Good
+389,42455,Human 1,,More-or-less
+36,36881,Human 2,,More-or-less
+189,6120,Human 2,,More-or-less
+222,39930,Human 2,,Good
+381,42481,Human 2,,Bad
+32,18374,Human 2,,Good
+186,2219,Human 2,,More-or-less
+293,25795,Human 2,,Bad
+430,4407,Human 2,Good,Good
+186,21167,Human 2,,Bad
+32,38318,Human 2,,More-or-less
+189,28375,Human 2,,Bad
+207,18375,Human 2,,Good
+207,34431,Human 2,,More-or-less
+76,32371,Human 2,,Bad
+176,11944,Human 2,,More-or-less
+222,19839,Human 2,,More-or-less
+261,8002,Human 2,,More-or-less
+344,2048,Human 2,,More-or-less
+297,18131,Human 2,,Good
+189,19474,Human 2,,Good
+297,40929,Human 2,Bad,Good
+362,29411,Human 2,,Bad
+222,16579,Human 2,,Good
+84,20768,Human 2,,Bad
+367,27058,Human 2,,Good
+76,31848,Human 2,,Bad
+344,2089,Human 2,,Bad
+221,33425,Human 2,Bad,Bad
+471,19031,Human 2,Bad,Bad
+32,26142,Human 2,,More-or-less
+222,19011,Human 2,,Bad
+186,7928,Human 2,More-or-less,Bad
+375,21996,Human 2,,More-or-less
+367,4410,Human 2,,Good
+293,33984,Human 2,,Good
+222,41180,Human 2,,Bad
+117,33610,Human 2,More-or-less,Good
+131,29094,Human 2,Bad,Bad
+367,23967,Human 2,,Good
+463,25625,Human 2,Good,Good
+120,24242,Human 2,Bad,More-or-less
+293,37368,Human 2,,Bad
+367,27951,Human 2,,Good
+76,1194,Human 2,,Bad
+362,29412,Human 2,,Bad
+221,38713,Human 2,,Bad
+76,25005,Human 2,,Bad
+344,3424,Human 2,,Bad
+375,14189,Human 2,,More-or-less
+261,23713,Human 2,,More-or-less
+375,39076,Human 2,,More-or-less
+76,3224,Human 2,,Bad
+344,19798,Human 2,,More-or-less
+189,26970,Human 2,,Good
+456,22504,Human 2,,Good
+32,3272,Human 2,,More-or-less
+117,35403,Human 2,Good,Good
+105,13255,Human 2,Good,More-or-less
+222,28554,Human 2,,More-or-less
+367,38714,Human 2,,Good
+344,22737,Human 2,,More-or-less
+375,39112,Human 2,,More-or-less
+84,21015,Human 2,,Bad
+239,12713,Human 2,,Good
+425,4719,Human 2,Good,Good
+222,23795,Human 2,,More-or-less
+189,26287,Human 2,,Good
+344,14451,Human 2,,More-or-less
+222,67,Human 2,,Bad
+117,10244,Human 2,,More-or-less
+76,32370,Human 2,,Bad
+222,29288,Human 2,,Bad
+222,40523,Human 2,,Good
+409,30823,Human 2,More-or-less,More-or-less
+459,11873,Human 2,More-or-less,Good
+344,38301,Human 2,,More-or-less
+375,29021,Human 2,,Bad
+222,6382,Human 2,,Bad
+297,5814,Human 2,,Good
+297,30446,Human 2,,Good
+344,28884,Human 2,,More-or-less
+189,26432,Human 2,,Bad
+297,22839,Human 2,,Good
+367,14659,Human 2,,Good
+222,42367,Human 2,Good,More-or-less
+84,15359,Human 2,Bad,Bad
+131,38468,Human 2,Good,Good
+207,24133,Human 2,,More-or-less
+430,31426,Human 2,More-or-less,More-or-less
+362,22270,Human 2,,Bad
+1,7997,Human 2,More-or-less,
+375,39107,Human 2,,More-or-less
+344,30010,Human 2,,More-or-less
+84,21018,Human 2,,More-or-less
+362,18416,Human 2,,More-or-less
+239,38211,Human 2,,Good
+144,41799,Human 2,More-or-less,Good
+222,38836,Human 2,,Bad
+344,20251,Human 2,,More-or-less
+389,42455,Human 2,,Bad

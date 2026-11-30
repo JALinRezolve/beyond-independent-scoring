@@ -1,0 +1,162 @@
+\begin{tikzpicture}[
+  x=1cm,
+  y=1cm,
+  font=\normalsize,
+  arr/.style={-{Latex[length=2mm,width=1.25mm]}, draw=MethodInk, line width=0.55pt},
+  dasharr/.style={-{Latex[length=2mm,width=1.25mm]}, dashed, draw=MethodInk, line width=0.55pt},
+  relation/.style={draw=MethodNavy!68, line width=0.52pt, opacity=0.58},
+  box/.style={
+    draw=MethodInk,
+    fill=white,
+    rounded corners=2pt,
+    align=center,
+    minimum height=9mm,
+    inner xsep=3pt,
+    inner ysep=3pt
+  },
+  phase/.style={font=\normalsize\bfseries, text=MethodNavy, anchor=west},
+  prod/.style={
+    draw=MethodAmberDark,
+    fill=MethodAmber,
+    rounded corners=2pt,
+    align=center,
+    text width=21.5mm,
+    minimum height=9mm,
+    inner xsep=2pt,
+    inner ysep=1.5pt,
+    font=\normalsize
+  },
+  attr/.style={
+    draw=MethodNavy,
+    fill=MethodBlue,
+    rounded corners=2pt,
+    align=center,
+    text width=26mm,
+    minimum height=8.5mm,
+    inner xsep=2pt,
+    inner ysep=1.5pt,
+    font=\normalsize
+  },
+  graphpanel/.style={
+    draw=MethodNavy!72,
+    fill=MethodPanelBlue,
+    rounded corners=3pt,
+    inner xsep=6pt,
+    inner ysep=6pt
+  },
+  panel/.style={
+    draw=MethodInk,
+    fill=MethodPanel,
+    rounded corners=4pt,
+    inner xsep=8pt,
+    inner ysep=7pt
+  },
+  note/.style={font=\scriptsize, text=MethodInk, fill=white, inner sep=1.5pt}
+]
+
+\colorlet{MethodInk}{black!78}
+\colorlet{MethodNavy}{blue!52!black}
+\colorlet{MethodBlue}{blue!13}
+\colorlet{MethodPanelBlue}{blue!4}
+\colorlet{MethodAmber}{orange!20}
+\colorlet{MethodAmberDark}{orange!60!black}
+\colorlet{MethodPanel}{black!1.5}
+
+% -------------------- Offline stage --------------------
+% This graph excerpt is validated against the source WANDS product table by
+% the Python generator.  Product labels are shortened only for legibility.
+% Relations are drawn first, so the subsequently painted nodes mask the line
+% interiors and the edges appear to terminate cleanly at each node boundary.
+\draw[relation] (4.75,0.45) -- (4.55,-0.85);
+\draw[relation] (4.75,0.45) -- (7.00,-0.85);
+\draw[relation] (4.75,0.45) -- (9.45,-0.85);
+\draw[relation] (4.75,0.45) -- (11.90,-0.85);
+\draw[relation] (8.25,0.45) -- (4.55,-0.85);
+\draw[relation] (8.25,0.45) -- (7.00,-0.85);
+\draw[relation] (11.75,0.45) -- (7.00,-0.85);
+\draw[relation] (11.75,0.45) -- (9.45,-0.85);
+\draw[relation] (11.75,0.45) -- (11.90,-0.85);
+
+\node[attr] (a-class) at (4.75,0.45) {\textbf{Product class}\\Beds};
+\node[attr] (a-bedtype) at (8.25,0.45) {\textbf{Bed type}\\four poster};
+\node[attr] (a-color) at (11.75,0.45) {\textbf{Color}\\black};
+
+\node[prod] (p-453) at (4.55,-0.85) {\textbf{Effingham}\\four-poster};
+\node[prod] (p-454) at (7.00,-0.85) {\textbf{Patricia}\\four-poster};
+\node[prod] (p-500) at (9.45,-0.85) {\textbf{Larrabee}\\sleigh};
+\node[prod] (p-1282) at (11.90,-0.85) {\textbf{Valhalla}\\storage};
+
+\node[font=\normalsize\bfseries, text=MethodNavy]
+  (graph-title) at (8.25,1.40)
+  {Illustrative product--attribute graph};
+
+% An invisible fitted node supplies stable anchors for the surrounding boxes.
+% Its visible background is drawn later, above the outer panel but behind all
+% content, so the two pale fills do not obscure one another.
+\node[fit=(graph-title)(a-class)(a-bedtype)(a-color)
+  (p-453)(p-454)(p-500)(p-1282), inner sep=6pt] (graph) {};
+
+\node[box, text width=23mm, left=6mm of graph] (meta)
+  {catalog\\metadata};
+
+\node[box, text width=27mm, right=6mm of graph] (xmat)
+  {weighted sparse\\incidence matrix $X$};
+
+\draw[arr] (meta) -- (graph);
+\draw[arr] (graph) -- (xmat);
+
+\node[phase] (offline-title) at (0.0,2.16)
+  {Offline: catalog graph construction};
+
+\begin{scope}[on background layer]
+  \node[panel, fit=(offline-title)(meta)(graph)(xmat)] (offpanel) {};
+  \node[graphpanel, fit=(graph-title)(a-class)(a-bedtype)(a-color)
+    (p-453)(p-454)(p-500)(p-1282)] (graph-background) {};
+\end{scope}
+
+% -------------------- Online stage --------------------
+\node[box, text width=10mm] (query) at (0.72,-4.08)
+  {query\\$q$};
+
+\node[box, text width=28mm, right=3mm of query] (retr)
+  {\mbox{lexical score $\ell_q(p)$}\\
+   \mbox{dense score $d_q(p)$}\\
+   combine to $\rho_q(p)$};
+
+\node[box, text width=18mm, right=3mm of retr] (cand)
+  {ranked\\candidates $C_q$};
+
+\node[box, text width=11mm, right=3mm of cand] (seeds)
+  {top-$s$\\seeds};
+
+\node[box, text width=29mm, right=3mm of seeds] (prop)
+  {graph propagation\\$g_q=XX^\top z_q$};
+
+\node[box, text width=20mm, right=3mm of prop] (fuse)
+  {fuse graph +\\retrieval score};
+
+\node[box, text width=18mm, right=3mm of fuse] (rerank)
+  {reranked\\$C_q$};
+
+\draw[arr] (query) -- (retr);
+\draw[arr] (retr) -- (cand);
+\draw[arr] (cand) -- (seeds);
+\draw[arr] (seeds) -- (prop);
+\draw[arr] (prop) -- (fuse);
+\draw[arr] (fuse) -- (rerank);
+
+\node[phase] (online-title) at (0.0,-3.02)
+  {Online: retrieval, propagation, and reranking};
+
+\begin{scope}[on background layer]
+  \node[panel, fit=(online-title)(query)(retr)(cand)(seeds)(prop)(fuse)(rerank)]
+    (onpanel) {};
+\end{scope}
+
+% The catalog matrix is built and stored before query-time propagation.
+\coordinate (store-turn) at ([yshift=-17mm]xmat.south);
+\draw[dasharr] (xmat.south) -- (store-turn) -| (prop.north);
+\node[note, anchor=east] at ([xshift=-1.5mm,yshift=-7mm]xmat.south)
+  {stored offline};
+
+\end{tikzpicture}
