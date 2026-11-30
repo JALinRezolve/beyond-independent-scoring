@@ -5,6 +5,7 @@
 [![WSDM 2027](https://img.shields.io/badge/WSDM-2027-blue.svg)](https://doi.org/10.1145/3862322.3863808)
 [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3862322.3863808-informational.svg)](https://doi.org/10.1145/3862322.3863808)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](https://www.python.org/)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange.svg)](LICENSE)
 
 **Junan Lin**<sup>1,2</sup> · **Diogo S. Carvalho**<sup>2</sup> · **Shereef Bankole**<sup>2</sup> · **Senka Krivić**<sup>3,2</sup> · **Salman Ahmad**<sup>2</sup>
 
@@ -172,6 +173,10 @@ Expected SHA-256 checksums:
 </details>
 
 ---
+
+## License
+
+The code in this repository is released under the [PolyForm Noncommercial License 1.0.0](LICENSE) (free for noncommercial research; commercial use requires permission). Third-party dataset and model licences and notices are in `artifacts/licenses/`.
 
 ## Citation
 
